@@ -1,0 +1,6 @@
+{
+  "name": "Casa Nove — Gastronomia Contemporânea (Demonstração)",
+  "description": "Site modelo de demonstração comercial para o restaurante Casa Nove em Goiânia, Goiás, com cardápio ilustrativo, história e contato via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
